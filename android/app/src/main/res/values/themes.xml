@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base app theme. Compose paints the real UI; this just avoids an action
+         bar and a white launch flash. Parent is a guaranteed-present framework theme. -->
+    <style name="Theme.Blackout" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/blackout_bg</item>
+        <item name="android:statusBarColor">@color/blackout_bg</item>
+        <item name="android:navigationBarColor">@color/blackout_bg</item>
+    </style>
+</resources>

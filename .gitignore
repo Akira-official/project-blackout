@@ -1,0 +1,44 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Configuration & Secrets
+desktop/config/config.json
+desktop/credentials/
+*.jks
+*.keystore
+*.pem
+*.key
+
+# Runtime Data & Logs
+desktop/logs/
+desktop/downloads/
+desktop/blackout.db
+desktop/config/heartbeat.tmp
+desktop/config/resume_data/
+
+# Build & Installer Outputs
+dist/
+dist_installer/
+build/
+*.spec.log
+
+# Android Build Outputs
+android/.gradle/
+android/app/build/
+android/app/release/
+.idea/
+.gradle/
+*.apk
+*.aab
+
+# OS Generated Files
+.DS_Store
+Thumbs.db
+
+downloads/
+logs/
+*.db
+*.db-*
+desktop/assets/pairing_qr.png

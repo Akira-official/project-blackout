@@ -1,0 +1,27 @@
+# PROJECT BLACKOUT (Desktop Receiver) — runtime dependencies
+# Install with:  pip install -r desktop/requirements.txt
+
+# --- Core (required) ---
+PyQt6>=6.5.0
+PyQt6-Qt6>=6.5.0
+requests>=2.31.0
+cryptography>=41.0.0
+
+# --- Publishing (YouTube / Instagram); app runs in simulation mode if absent ---
+google-api-python-client>=2.100.0
+google-auth-oauthlib>=1.1.0
+google-auth-httplib2>=0.1.1
+
+# --- Optional integrations (graceful fallbacks exist if missing) ---
+keyring>=24.2.0        # secure token storage (falls back to encrypted file)
+plyer>=2.1.0           # native toast notifications (falls back to logs)
+Pillow>=10.0.0         # QR image rendering
+qrcode[pil]>=7.4.2     # pairing QR generation (falls back to text payload)
+
+# --- Dev / test ---
+pytest>=7.4.0
+
+# --- Optional, NOT pip-installable on all platforms ---
+# The receiver's transport is the built-in chunked TCP engine, so libtorrent is
+# optional. Install a matching wheel only if you want BitTorrent interop:
+#   libtorrent>=2.0.0

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="blackout_bg">#FF0F172A</color>
+    <color name="blackout_accent">#FF00D4FF</color>
+    <color name="ic_launcher_background">#FF0F172A</color>
+</resources>

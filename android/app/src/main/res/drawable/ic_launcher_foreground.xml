@@ -1,0 +1,10 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Stylized sunglasses (the BLACKOUT motif), centered in the 72dp safe zone. -->
+    <path
+        android:fillColor="#00D4FF"
+        android:pathData="M28,46 h52 a5,5 0 0 1 5,5 v5 a13,13 0 0 1 -13,13 h-7 a11,11 0 0 1 -10.5,-8 h-5 a11,11 0 0 1 -10.5,8 h-7 a13,13 0 0 1 -13,-13 v-5 a5,5 0 0 1 5,-5 z" />
+</vector>

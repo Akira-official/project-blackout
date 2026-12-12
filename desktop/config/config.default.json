@@ -1,0 +1,36 @@
+{
+  "app": {
+    "launch_on_startup": true,
+    "minimize_to_tray": true,
+    "max_download_speed_kbps": 0,
+    "max_upload_speed_kbps": 0,
+    "listening_port_start": 6881,
+    "listening_port_end": 6891,
+    "pairing_socket_port": 51413,
+    "concurrent_processing_limit": 1
+  },
+  "paths": {
+    "incoming_folder": "./downloads/incoming",
+    "processed_folder": "./downloads/processed",
+    "archive_folder": "./downloads/archive",
+    "failed_folder": "./downloads/failed",
+    "delete_raw_after_conversion": false
+  },
+  "ffmpeg": {
+    "quality_preset": "balanced",
+    "max_resolution": "1080p",
+    "thumbnail_timestamp_sec": 3
+  },
+  "youtube": {
+    "enabled": true,
+    "default_privacy": "public",
+    "default_category": "22"
+  },
+  "instagram": {
+    "enabled": true,
+    "post_type": "reels"
+  },
+  "pairing": {
+    "paired_devices": []
+  }
+}
