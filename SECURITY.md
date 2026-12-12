@@ -32,3 +32,5 @@ PROJECT BLACKOUT enforces multi-layer security protections across P2P transfers 
 ## Reporting Vulnerabilities
 
 If you discover a potential security vulnerability in PROJECT BLACKOUT, please report it privately from this repository's **Security → Report a vulnerability** page. Do not open public GitHub issues for security vulnerabilities.
+
+If that page is not available, email support@vyomagroup.online.
